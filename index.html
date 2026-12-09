@@ -163,7 +163,8 @@
     .newsletter h2,
     .who h2,
     .work-with-me h2,
-    .workshops h2 {
+    .workshops h2,
+    .communication-circle h2 {
       font-size: clamp(1.6rem, 3vw, 2rem);
       font-weight: 700;
     }
@@ -455,6 +456,25 @@
       color: var(--ink-soft);
       font-size: 0.98rem;
       margin: 0;
+    }
+
+    .communication-circle {
+      padding: 4rem 0;
+      background: var(--cream-deep);
+    }
+
+    .communication-circle h2 {
+      margin: 0 0 0.75rem;
+    }
+
+    .communication-circle p {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--ink-soft);
+    }
+
+    .communication-circle p + p {
+      margin-top: 0.75rem;
     }
 
     .luma-btn {
@@ -789,8 +809,8 @@
         <div>
           <h2>Interested in working together?</h2>
           <p>Let's have a chat! We'll use the call to explore what’s top of mind for you and whether coaching feels like the right fit.</p>
-          <p>Not quite ready to dive in? You can dip your toes into the world of social health by attending one of my upcoming workshops!</p>
-          <p>I'm currently enrolled in a coaching certification program through CTEDU, with a specialization in relationship coaching. I bring that training into every session alongside my Master's in Psychological Sciences.</p>
+          <p>I'm a certified life coach through Coach Training EDU with a specialization in relationship coaching.</p>
+          <p>Not quite ready to dive in? You can dip your toes into the world of social health by attending one of my <a href="#workshops">upcoming workshops</a>!</p>
           <a href="https://calendly.com/keragan-cavolo/discovery-call" target="_blank" rel="noopener noreferrer" class="button">Book a free 20-minute discovery call</a>
         </div>
         <aside class="work-aside">
@@ -828,6 +848,14 @@
             <p class="ws-meta">Jan 28, 2026 · 6:30 PM · 226 W 72nd St apt 2b</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="communication-circle" id="communication-circle" aria-labelledby="communication-circle-title">
+      <div class="workshops-inner">
+        <h2 id="communication-circle-title">Compassionate Communication Circle</h2>
+        <p><strong>Better conversations take practice.</strong> I lead a small group in North Brooklyn where we practice speaking honestly about what we feel and need, listening with empathy, and responding with compassion. Think of it as a book club with practice: we use Nonviolent Communication readings, partner exercises, and role-play to work through real-life conversations. No prior experience needed.</p>
+        <p>Interested in joining a future circle? An interest form is coming soon.</p>
       </div>
     </section>
 
